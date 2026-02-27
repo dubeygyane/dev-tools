@@ -1,0 +1,96 @@
+/* Strategy Definitions - Using clamp() to ensure a readable minimum size while scaling with cqw */
+
+.strategy-mobile {
+    --heading-size: clamp(1.5rem, 10cqw, 2.5rem);
+    --text-size: clamp(0.875rem, 4cqw, 1.125rem);
+    --price-size: clamp(1.125rem, 6cqw, 1.75rem);
+}
+
+.strategy-tablet {
+    --heading-size: clamp(1.75rem, 8cqw, 3rem);
+    --text-size: clamp(1rem, 3cqw, 1.25rem);
+    --price-size: clamp(1.25rem, 5cqw, 2rem);
+}
+
+/* 
+   Desktop strategies were too small because raw cqw (like 4cqw) 
+   becomes tiny in narrow containers (e.g. 400px container = 16px heading).
+   Now using clamp with higher minimums and cqw for fluid growth.
+*/
+.strategy-desktop-sm {
+    --heading-size: clamp(1.75rem, 5cqw, 3.5rem);
+    --text-size: clamp(1rem, 2cqw, 1.4rem);
+    --price-size: clamp(1.25rem, 3cqw, 2.25rem);
+}
+
+.strategy-desktop-md {
+    --heading-size: clamp(2rem, 6cqw, 4.5rem);
+    --text-size: clamp(1.125rem, 2.5cqw, 1.6rem);
+    --price-size: clamp(1.5rem, 4cqw, 2.75rem);
+}
+
+.strategy-desktop-lg {
+    --heading-size: clamp(2.5rem, 8cqw, 6rem);
+    --text-size: clamp(1.25rem, 3cqw, 2rem);
+    --price-size: clamp(1.75rem, 5cqw, 3.5rem);
+}
+
+.strategy-showcase {
+    --heading-size: clamp(1.5rem, 7cqw, 3.5rem);
+    --text-size: clamp(0.9rem, 2cqw + 0.2rem, 1.25rem);
+    --price-size: clamp(1.25rem, 5cqw, 2.5rem);
+}
+
+/* Showcase Layout Shift */
+@container demo (min-width: 500px) {
+    .strategy-showcase .card-component {
+        flex-direction: row;
+        align-items: stretch;
+    }
+
+    .strategy-showcase .card-image-wrapper {
+        width: 45%;
+        aspect-ratio: auto;
+        min-height: 300px;
+    }
+
+    .strategy-showcase .card-content-wrapper {
+        padding: clamp(2rem, 8cqw, 4.5rem);
+    }
+}
+
+/* Price logic */
+.card-product-price {
+    font-size: var(--price-size);
+}
+
+/* Shared Responsive Utilities */
+.responsive-card,
+.card-component {
+    padding: clamp(1.25rem, 5cqw, 3.5rem);
+    display: flex;
+    flex-direction: column;
+    gap: clamp(1rem, 4cqw, 2.5rem);
+    border-radius: var(--radius);
+    background: var(--card);
+}
+
+.responsive-heading {
+    font-size: var(--heading-size);
+    line-height: 1.05;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+}
+
+.responsive-text {
+    font-size: var(--text-size);
+    line-height: 1.6;
+    color: var(--muted-foreground);
+}
+
+.responsive-button {
+    padding: clamp(0.6rem, 2cqw, 1rem) clamp(1rem, 4cqw, 2rem);
+    font-size: var(--text-size);
+    width: fit-content;
+    border-radius: clamp(0.5rem, 2cqw, 1rem);
+}

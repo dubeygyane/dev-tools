@@ -1,0 +1,94 @@
+.container {
+    position: relative;
+    border-radius: 0.75rem;
+    background-color: #0f172a;
+    /* Slate 900 */
+    border: 1px solid #1e293b;
+    /* Slate 800 */
+    overflow: hidden;
+    width: 100%;
+    margin: 1rem 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 1rem;
+    background-color: #1e293b;
+    /* Slate 800 */
+    border-bottom: 1px solid #334155;
+    /* Slate 700 */
+}
+
+.language {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-size: 0.75rem;
+    color: #94a3b8;
+    /* Slate 400 */
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.copyButton {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+    font-size: 0.75rem;
+    color: #cbd5e1;
+    /* Slate 300 */
+    background: transparent;
+    border: 1px solid #334155;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.copyButton:hover {
+    background-color: #334155;
+    color: #ffffff;
+}
+
+.copyButton.copied {
+    background-color: #059669;
+    /* Emerald 600 */
+    border-color: #059669;
+    color: #ffffff;
+}
+
+.codeWrapper {
+    padding: 1rem;
+    overflow-x: auto;
+}
+
+.pre {
+    margin: 0;
+    padding: 0;
+}
+
+.code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    color: #10b981;
+    /* Emerald 500 */
+}
+
+/* Custom scrollbar for code blocks */
+.codeWrapper::-webkit-scrollbar {
+    height: 6px;
+}
+
+.codeWrapper::-webkit-scrollbar-track {
+    background: #0f172a;
+}
+
+.codeWrapper::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 3px;
+}
+
+.codeWrapper::-webkit-scrollbar-thumb:hover {
+    background: #475569;
+}

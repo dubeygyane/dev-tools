@@ -1,0 +1,43 @@
+{
+  "name": "css-clamp-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CSS clamp() calculator for fluid typography. Generate responsive font-size clamp values using px, rem, vw, and cqw units.",
+  "keywords": [
+    "css clamp calculator",
+    "fluid typography",
+    "responsive font size",
+    "css clamp generator",
+    "nextjs tool",
+    "frontend tool",
+    "fluid design",
+    "container queries",
+    "vw",
+    "cqw",
+    "rem",
+    "px"
+  ],
+  "author": "CSS Clamp Calculator",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "next": "16.1.6",
+    "react": "19.2.3",
+    "react-bootstrap-icons": "^1.11.6",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.1.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,69 @@
+/* Typography.css */
+
+.typo-h1 {
+    font-size: var(--font-size-h1);
+    font-weight: var(--font-weight-h1);
+    line-height: var(--line-height-h1);
+    letter-spacing: var(--tracking-h1);
+}
+
+.typo-h2 {
+    font-size: var(--font-size-h2);
+    font-weight: var(--font-weight-h2);
+    line-height: var(--line-height-h2);
+    letter-spacing: var(--tracking-h2);
+}
+
+.typo-h3 {
+    font-size: var(--font-size-h3);
+    font-weight: var(--font-weight-h3);
+    line-height: var(--line-height-h3);
+}
+
+.typo-h4 {
+    font-size: var(--font-size-h4);
+    font-weight: var(--font-weight-h4);
+    line-height: var(--line-height-h4);
+}
+
+.typo-h5 {
+    font-size: var(--font-size-h5);
+    font-weight: var(--font-weight-h5);
+}
+
+.typo-h6 {
+    font-size: var(--font-size-h6);
+    font-weight: var(--font-weight-h6);
+}
+
+.typo-p {
+    font-size: var(--font-size-p);
+    line-height: var(--line-height-p);
+}
+
+.typo-lead {
+    font-size: var(--font-size-lead);
+    color: var(--muted-foreground);
+    line-height: var(--line-height-lead);
+}
+
+.typo-large {
+    font-size: var(--font-size-large);
+    font-weight: var(--font-weight-large);
+}
+
+.typo-small {
+    font-size: var(--font-size-small);
+    font-weight: var(--font-weight-small);
+    line-height: var(--line-height-small);
+}
+
+.typo-muted {
+    font-size: var(--font-size-muted);
+    color: var(--muted-foreground);
+}
+
+.typo-span {
+    font-size: inherit;
+    font-weight: inherit;
+}
